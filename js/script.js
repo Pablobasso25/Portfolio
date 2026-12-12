@@ -23,11 +23,25 @@ const translations = {
     // Projects Section
     "projects.subtitle": "Browse My Recent",
     "projects.title": "Projects",
-    "projects.project1.title": "Project One",
-    "projects.project2.title": "Project Two",
-    "projects.project3.title": "Project Three",
+    "projects.p1.title": "Molca Constructora",
+    "projects.p1.stack": "React · Vite · Node.js · Express · MySQL · JWT · Apache · PM2",
+    "projects.p1.desc": "Institutional site for a construction company, with a project portfolio and an admin panel. REST API with JWT authentication, deployed on a CentOS VPS behind Apache as a reverse proxy, with DNS and SSL.",
+    "projects.p2.title": "Online Catalog",
+    "projects.p2.stack": "React · TypeScript · Tailwind · Express · MongoDB · Docker",
+    "projects.p2.desc": "Full stack catalog platform for shops. API with JWT, Zod validation, rate limiting and Helmet, image uploads to Cloudinary, dockerized backend running on a VPS.",
+    "projects.p3.title": "Trébol Carrocerías",
+    "projects.p3.stack": "HTML · CSS · JavaScript · DNS · SSL",
+    "projects.p3.desc": "Responsive corporate website for a body-shop business. I also handled the .com.ar domain, DNS records (A, CNAME) and SSL.",
+    "projects.p4.title": "NexusCode Stock",
+    "projects.p4.stack": "React · Node.js · Modular architecture",
+    "projects.p4.desc": "Inventory control app for commercial clients, with an interactive demo so clients can test it in real time.",
+    "projects.p5.title": "Wavv Music",
+    "projects.p5.stack": "React · Node.js · Express · MongoDB · Mercado Pago (sandbox)",
+    "projects.p5.desc": "Final project of my Full Stack bootcamp: music streaming platform with user roles, a central database and Mercado Pago checkout in sandbox mode.",
     "projects.btn.github": "Github",
     "projects.btn.demo": "Live Demo",
+    "projects.btn.more": "See more",
+    "projects.btn.less": "See less",
 
     // Tech Section
     "tech.subtitle": "The core technologies powering my work",
@@ -39,7 +53,7 @@ const translations = {
     "about.subtitle": "Get To Know More",
     "about.title": "About Me",
     "about.experience": "Experience",
-    "about.experience.years": "1+ year",
+    "about.experience.years": "Freelance & Mentor",
     "about.experience.subtitle": "Full Stack Development",
     "about.education": "Education",
     "about.education.school": "RollingCode School",
@@ -76,6 +90,10 @@ const translations = {
     "certificates.cert5.title": "Backend & Database Integration Certification",
     "certificates.cert5.description": "Technical certification in server-side architecture and database management. Focused on building robust APIs, data security, and ensuring seamless integration between server-side logic and frontend applications.",
 
+    "certificates.cert6.title": "Ready to Code",
+    "certificates.cert6.description": "Ready to Code program at Rolling Code School.",
+    "certificates.cert7.title": "Scrum Professional Bootcamp",
+    "certificates.cert7.description": "1.5-month Scrum bootcamp: agile methodologies and teamwork under Scrum.",
     // Toast Messages
     "toast.darkMode": "🌙 Dark mode activated",
     "toast.lightMode": "☀️ Light mode activated",
@@ -103,11 +121,25 @@ const translations = {
     // Projects Section
     "projects.subtitle": "Explora Mis Proyectos Recientes",
     "projects.title": "Proyectos",
-    "projects.project1.title": "Proyecto Uno",
-    "projects.project2.title": "Proyecto Dos",
-    "projects.project3.title": "Proyecto Tres",
+    "projects.p1.title": "Molca Constructora",
+    "projects.p1.stack": "React · Vite · Node.js · Express · MySQL · JWT · Apache · PM2",
+    "projects.p1.desc": "Sitio institucional de una constructora, con portfolio de obras y panel de administración. API REST con autenticación JWT, desplegada en un VPS CentOS con Apache como proxy inverso, DNS y SSL.",
+    "projects.p2.title": "Catálogo Online",
+    "projects.p2.stack": "React · TypeScript · Tailwind · Express · MongoDB · Docker",
+    "projects.p2.desc": "Plataforma full stack de catálogo para comercios. API con JWT, validación con Zod, rate limiting y Helmet, carga de imágenes a Cloudinary y backend dockerizado en un VPS.",
+    "projects.p3.title": "Trébol Carrocerías",
+    "projects.p3.stack": "HTML · CSS · JavaScript · DNS · SSL",
+    "projects.p3.desc": "Sitio corporativo responsive para una carrocería. También me encargué del dominio .com.ar, los registros DNS (A, CNAME) y el SSL.",
+    "projects.p4.title": "NexusCode Stock",
+    "projects.p4.stack": "React · Node.js · Arquitectura modular",
+    "projects.p4.desc": "Aplicación de control de inventario para clientes comerciales, con una demo interactiva para probarla en tiempo real.",
+    "projects.p5.title": "Wavv Music",
+    "projects.p5.stack": "React · Node.js · Express · MongoDB · Mercado Pago (sandbox)",
+    "projects.p5.desc": "Proyecto final del bootcamp Full Stack: plataforma de streaming musical con roles de usuario, base de datos central y pagos con Mercado Pago en modo sandbox.",
     "projects.btn.github": "Github",
     "projects.btn.demo": "Demo en Vivo",
+    "projects.btn.more": "Ver más",
+    "projects.btn.less": "Ver menos",
 
     // Tech Section
     "tech.subtitle": "Las tecnologías principales que impulsan mi trabajo",
@@ -119,7 +151,7 @@ const translations = {
     "about.subtitle": "Conoce Más",
     "about.title": "Sobre Mí",
     "about.experience": "Experiencia",
-    "about.experience.years": "1+ año",
+    "about.experience.years": "Freelance y Mentor",
     "about.experience.subtitle": "Desarrollo Full Stack",
     "about.education": "Educación",
     "about.education.school": "RollingCode School",
@@ -157,6 +189,10 @@ const translations = {
       "Certificación en Backend e Integración de Base de Datos",
     "certificates.cert5.description": "Especialización técnica en el desarrollo de arquitecturas de servidor y gestión de bases de datos. Enfocado en la creación de APIs robustas, seguridad en el manejo de datos y la integración eficiente entre el servidor y el cliente.",
 
+    "certificates.cert6.title": "Ready to Code",
+    "certificates.cert6.description": "Programa Ready to Code de Rolling Code School.",
+    "certificates.cert7.title": "Scrum Professional Bootcamp",
+    "certificates.cert7.description": "Bootcamp de Scrum de 1,5 meses: metodologías ágiles y trabajo en equipo bajo Scrum.",
     // Toast Messages
     "toast.darkMode": "🌙 Modo oscuro activado",
     "toast.lightMode": "☀️ Modo claro activado",
@@ -532,3 +568,16 @@ function setupCertificatesModal() {
     }
   });
 }
+
+// Project cards: expand / collapse details
+document.addEventListener("click", (e) => {
+  const card = e.target.closest(".project-card");
+  if (!card) return;
+  if (e.target.closest(".project-more-btn")) {
+    card.classList.add("open");
+    card.querySelector(".project-panel").setAttribute("aria-hidden", "false");
+  } else if (e.target.closest(".project-less-btn")) {
+    card.classList.remove("open");
+    card.querySelector(".project-panel").setAttribute("aria-hidden", "true");
+  }
+});
